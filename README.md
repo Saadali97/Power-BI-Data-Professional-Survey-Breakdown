@@ -1,0 +1,1 @@
+630 data professionals' survey results were used to create an interactive Power BI dashboard.  includes graphics for language preferences, gender and role-specific pay, nation distribution, and satisfaction indicators.  constructed with Excel for data preparation, Power BI, and DAX for measurements.
